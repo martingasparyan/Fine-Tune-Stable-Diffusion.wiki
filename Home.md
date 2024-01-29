@@ -5,13 +5,13 @@ Welcome to the wiki page for the project that involved the fine-tuning of the ba
 
 ## Table of Contents
 1. [Introduction](#introduction)
-2. [Goals]()
-3. Getting Started
-4. Fine-Tuning Process
-5. Usage
-6. Results
-7. Contributing
-8. License
+2. [Goals](#goals)
+3. [Getting Started](#getting-started)
+4. [Fine-Tuning Process](#fine-tuning-process)
+5. [Usage](#usage)
+6. [Results](#results)
+7. [Contributing](#contributing)
+8. [License](#license)
 
 
 
