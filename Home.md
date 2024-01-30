@@ -37,13 +37,17 @@ To generate Renaissance Style Portraits using our Fine-Tuned model, follow the s
 **Training details:**
 The fine-tuning process involves adapting the Stable Diffusion model to the specific task of generating Renaissance-style portraits from textual descriptions.
 
-* The dataset we trained our model on can be found [here](https://huggingface.co/datasets/morj/renaissance_portraits/tree/main)
-* When you launch training, a diffusion model checkpoint will be generated epoch-wise only if the current loss is lower than the previous one. 
-For avoiding OOM and faster training, it's recommended to use a V100 GPU at least. We used an A100.
-* We fine-tuned the model on two different resolutions: 256x256 and 512x512. We only varied the batch size and number of epochs for fine-tuning with these two different resolutions.
+* The dataset we trained our model on can be found [here](https://huggingface.co/datasets/morj/renaissance_portraits/tree/main).
+We used 11 Renaissance portraits to train the model and created a .csv file with two columns, one for image path and the other for textual description.
+* When launching training, a diffusion model checkpoint is generated epoch-wise only if the current loss is lower than the previous one. 
+To avoid OOM and faster training, we used an A100 GPU in Google Colab.
+* We fine-tuned the model on two different resolutions: 256x256 and 512x512. We only varied the batch size and number of epochs for fine-tuning with these two different resolutions. The best results were obtained with 512 x 512 pixels, 72 epochs, batch size of 1 and mixed precision set to True.
 
 ## Results
-Explore and analyze the results of the fine-tuned model in the Results section.
+* Initially, we fine-tuned the model on a resolution of 256x256 with a Batch Size of 4 and 577 epochs. Below are some results along with comparisons to the results of the base model.
+* We can see that the fine-tuned model has more stable outputs than the original model. Even though the results can be aesthetically improved much more, the fine-tuning effects are visible.
+* For the 512x512 resolution, we observe something similar. So, we experimented with the unconditional_guidance_scale parameter and noticed that when it's set to 40 (while keeping the other arguments fixed), the results came out better
+
 
 ## Contributing
 We welcome contributions from the community! If you would like to contribute to the project, please contact us.
