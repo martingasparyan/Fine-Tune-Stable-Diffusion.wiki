@@ -49,6 +49,8 @@ To avoid OOM and faster training, we used an A100 GPU in Google Colab.
 * "A young man"
 <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_base.png" width="256" height="256">
 <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_256.png" width="256" height="256">
+<img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_512.png" width="256" height="256">
+
 
 * We can see that the fine-tuned model has more stable outputs than the original model. Even though the results can be aesthetically improved much more, the fine-tuning effects are visible in that the model adopts a Renaissance style.
 * For the 512x512 resolution, a similar . So, we experimented with the unconditional_guidance_scale parameter and noticed that when it's set to 40 (while keeping the other arguments fixed), the results came out better
