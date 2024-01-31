@@ -45,8 +45,13 @@ To avoid OOM and faster training, we used an A100 GPU in Google Colab.
 
 ## Results
 * Initially, we fine-tuned the model on a resolution of 256x256 with a Batch Size of 4 and 577 epochs. Below are some results along with comparisons to the results of the base model.
-* We can see that the fine-tuned model has more stable outputs than the original model. Even though the results can be aesthetically improved much more, the fine-tuning effects are visible.
-* For the 512x512 resolution, we observe something similar. So, we experimented with the unconditional_guidance_scale parameter and noticed that when it's set to 40 (while keeping the other arguments fixed), the results came out better
+
+* "A young man"
+<img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_base.png" width="256" height="256">
+<img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_256.png" width="256" height="256">
+
+* We can see that the fine-tuned model has more stable outputs than the original model. Even though the results can be aesthetically improved much more, the fine-tuning effects are visible in that the model adopts a Renaissance style.
+* For the 512x512 resolution, a similar . So, we experimented with the unconditional_guidance_scale parameter and noticed that when it's set to 40 (while keeping the other arguments fixed), the results came out better
 
 
 ## Contributing
