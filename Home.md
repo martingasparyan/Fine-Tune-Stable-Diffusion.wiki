@@ -44,14 +44,55 @@ To avoid OOM and faster training, we used an A100 GPU in Google Colab.
 * We fine-tuned the model on two different resolutions: 256x256 and 512x512. We only varied the batch size and number of epochs for fine-tuning with these two different resolutions. The best results were obtained with 512 x 512 pixels, 72 epochs, batch size of 1 and mixed precision set to True.
 
 ## Results
+The images below showcase the outcomes of our fine-tuned Stable Diffusion model, each captioned with the prompt provided to the model during generation. The images are arranged from left to right, where:
+
+* The leftmost images are produced by the base Stable Diffusion model without fine-tuning.
+* The middle images are fine-tuned on a resolution of 256x256 pixels with a batch size of 4, for 577 epochs.
+* The rightmost images are fine-tuned on a resolution of 512x512 pixels, using a batch size of 1, and continuing for 72 epochs. Additionally, mixed precision is enabled, enhancing the precision and efficiency of the training process.
+
+
+
+1.  "A young man."
+
+<p align="center">
+  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_base.png" width="256" height="256">
+&nbsp; &nbsp; &nbsp; &nbsp;
+  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_256.png" width="256" height="256">
+&nbsp; &nbsp; &nbsp; &nbsp;
+  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_512.png" width="256" height="256">
+</p>
+
+2. "A young woman with blue eyes against a dark background."
+
+<p align="center">
+  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_blue_eyes_base.png" width="256" height="256">
+&nbsp; &nbsp; &nbsp; &nbsp;
+  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_with_blue_eyes_256.png" width="256" height="256">
+&nbsp; &nbsp; &nbsp; &nbsp;
+  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_blue_eyes_512.png" width="256" height="256">
+</p>
+
+3. "A woman against a dark background looking mysterious."
+
+<p align="center">
+  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_dark_background_base.png" width="256" height="256">
+&nbsp; &nbsp; &nbsp; &nbsp;
+  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_dark_background512.png" width="256" height="256">
+</p>
+
+
+
+4. To test the spectrum of our model's complexity, we also prompted it with an unknown and untrained text prompt. 
+"A beautiful horse running through a field"
+<p align="center">
+  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/base_dziuk.png" width="256" height="256">
+&nbsp; &nbsp; &nbsp; &nbsp;
+  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/horse_512.png" width="256" height="256">
+</p>
+
+
+## Conclusion
 * Initially, we fine-tuned the model on a resolution of 256x256 with a Batch Size of 4 and 577 epochs. Below are some results along with comparisons to the results of the base model.
-
-* "A young man"
-<img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_base.png" width="256" height="256">
-<img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_256.png" width="256" height="256">
-<img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_512.png" width="256" height="256">
-
-
 * We can see that the fine-tuned model has more stable outputs than the original model. Even though the results can be aesthetically improved much more, the fine-tuning effects are visible in that the model adopts a Renaissance style.
 * For the 512x512 resolution, a similar . So, we experimented with the unconditional_guidance_scale parameter and noticed that when it's set to 40 (while keeping the other arguments fixed), the results came out better
 
