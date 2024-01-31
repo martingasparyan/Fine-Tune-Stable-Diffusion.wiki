@@ -52,7 +52,7 @@ The images below showcase the outcomes of our fine-tuned Stable Diffusion model,
 
 
 
-1.  "A young man."
+1.  **Prompt:** "A young man."
 
 <p align="center">
   <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_base.png" width="256" height="256">
@@ -62,7 +62,7 @@ The images below showcase the outcomes of our fine-tuned Stable Diffusion model,
   <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_512.png" width="256" height="256">
 </p>
 
-2. "A young woman with blue eyes against a dark background."
+2. **Prompt:** "A young woman with blue eyes against a dark background."
 
 <p align="center">
   <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_blue_eyes_base.png" width="256" height="256">
@@ -72,7 +72,7 @@ The images below showcase the outcomes of our fine-tuned Stable Diffusion model,
   <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_blue_eyes_512.png" width="256" height="256">
 </p>
 
-3. "A woman against a dark background looking mysterious."
+3. **Prompt:** "A woman against a dark background looking mysterious."
 
 <p align="center">
   <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_dark_background_base.png" width="256" height="256">
@@ -82,8 +82,9 @@ The images below showcase the outcomes of our fine-tuned Stable Diffusion model,
 
 
 
-4. To test the spectrum of our model's complexity, we also prompted it with an unknown and untrained text prompt. 
-"A beautiful horse running through a field"
+4. To test the spectrum of our model's complexity, we also prompted with an untrained text prompt. 
+   
+   **Prompt:** "A beautiful horse running through a field"
 <p align="center">
   <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/base_dziuk.png" width="256" height="256">
 &nbsp; &nbsp; &nbsp; &nbsp;
@@ -91,10 +92,10 @@ The images below showcase the outcomes of our fine-tuned Stable Diffusion model,
 </p>
 
 
-## Conclusion
-* Initially, we fine-tuned the model on a resolution of 256x256 with a Batch Size of 4 and 577 epochs. Below are some results along with comparisons to the results of the base model.
-* We can see that the fine-tuned model has more stable outputs than the original model. Even though the results can be aesthetically improved much more, the fine-tuning effects are visible in that the model adopts a Renaissance style.
-* For the 512x512 resolution, a similar . So, we experimented with the unconditional_guidance_scale parameter and noticed that when it's set to 40 (while keeping the other arguments fixed), the results came out better
+### Conclusion
+* Initially, we fine-tuned the model on a resolution of 256x256 with a Batch Size of 4 and 577 epochs. We can clearly see that the fine-tuned model had more stable outputs than the base model. Although the results can be aesthetically improved much more, the fine-tuning effects are visible in that the model adopts the desired Renaissance style.
+* With further fine-tuning, the Batch Size and the epochs were set to 4 and 577 respectively. The resulting model demonstrated increased stability and a refined aesthetic that outshone the initial 256x256 resolution. Additionally, we experimented with the unconditional_guidance_scale parameter and noticed that when it's set to 40 (while keeping the other arguments fixed), the results came out better. Ultimately, the outputs showcased a closer alignment to the dataset and a more authentic embodiment of the Renaissance style.
+
 
 
 ## Contributing
