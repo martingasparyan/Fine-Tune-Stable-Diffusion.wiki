@@ -77,9 +77,10 @@ The images below showcase the outcomes of our fine-tuned Stable Diffusion model,
 <p align="center">
   <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_dark_background_base.png" width="256" height="256">
 &nbsp; &nbsp; &nbsp; &nbsp;
+  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_mysterious_dark_background_256.png" width="256" height="256">
+&nbsp; &nbsp; &nbsp; &nbsp;
   <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_dark_background512.png" width="256" height="256">
 </p>
-
 
 
 4. To test the spectrum of our model's complexity, we also prompted with an untrained text prompt. 
