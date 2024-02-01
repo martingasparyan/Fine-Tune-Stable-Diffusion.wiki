@@ -72,7 +72,7 @@ The images below showcase the outcomes of our fine-tuned Stable Diffusion model,
 
 | <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_blue_eyes_base.png" width="256" height="256"> | <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_with_blue_eyes_256.png" width="256" height="256"> | <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_blue_eyes_512.png" width="256" height="256"> |
 | --- | --- | --- |
-| Baseline Stable Diffusion | Finetuned on 256x256 with a batch size of 4, for 577 epochs  | Finetuned on 512x512, with a batch size of 1, for 72 epochs |
+| Baseline Stable Diffusion Model on a 256x256 pixel resolution | Finetuned on 256x256 with a batch size of 4, for 577 epochs  | Finetuned on 512x512, with a batch size of 1, for 72 epochs |
 
 
 
@@ -84,7 +84,7 @@ The images below showcase the outcomes of our fine-tuned Stable Diffusion model,
 
 | <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_dark_background_base.png" width="256" height="256"> | <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_mysterious_dark_background_256.png" width="256" height="256"> | <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_dark_background512.png" width="256" height="256"> |
 | --- | --- | --- |
-| Baseline Stable Diffusion | Finetuned on 256x256 with a batch size of 4, for 577 epochs  | Finetuned on 512x512, with a batch size of 1, for 72 epochs |
+| Baseline Stable Diffusion Model on a 256x256 pixel resolution | Finetuned on 256x256 with a batch size of 4, for 577 epochs  | Finetuned on 512x512, with a batch size of 1, for 72 epochs |
 
 
 
