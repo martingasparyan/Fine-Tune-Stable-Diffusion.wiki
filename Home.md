@@ -49,48 +49,57 @@ The images below showcase the outcomes of our fine-tuned Stable Diffusion model,
 * The leftmost images are produced by the base Stable Diffusion model without fine-tuning.
 * The middle images are fine-tuned on a resolution of 256x256 pixels with a batch size of 4, for 577 epochs.
 * The rightmost images are fine-tuned on a resolution of 512x512 pixels, using a batch size of 1, and continuing for 72 epochs. Additionally, mixed precision is enabled, enhancing the precision and efficiency of the training process.
-
-
+<br>
 
 1.  **Prompt:** "A young man."
 
-<p align="center">
-  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_base.png" width="256" height="256">
-&nbsp; &nbsp; &nbsp; &nbsp;
-  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_256.png" width="256" height="256">
-&nbsp; &nbsp; &nbsp; &nbsp;
-  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_512.png" width="256" height="256">
-</p>
+<div align="center">
+
+| <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_base.png" width="256" height="256"> | <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_256.png" width="256" height="256"> | <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/young_man_512.png" width="256" height="256"> |
+| --- | --- | --- |
+| Baseline Stable Diffusion | Finetuned on 256x256 with a batch size of 4, for 577 epochs  | Finetuned on 512x512, with a batch size of 1, for 72 epochs |
+
+</div>
+
+<br>
 
 2. **Prompt:** "A young woman with blue eyes against a dark background."
 
-<p align="center">
-  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_blue_eyes_base.png" width="256" height="256">
-&nbsp; &nbsp; &nbsp; &nbsp;
-  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_with_blue_eyes_256.png" width="256" height="256">
-&nbsp; &nbsp; &nbsp; &nbsp;
-  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_blue_eyes_512.png" width="256" height="256">
-</p>
+
+<div align="center">
+
+| <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_blue_eyes_base.png" width="256" height="256"> | <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_with_blue_eyes_256.png" width="256" height="256"> | <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_blue_eyes_512.png" width="256" height="256"> |
+| --- | --- | --- |
+| Baseline Stable Diffusion | Finetuned on 256x256 with a batch size of 4, for 577 epochs  | Finetuned on 512x512, with a batch size of 1, for 72 epochs |
+</div>
+
+
+<br>
 
 3. **Prompt:** "A woman against a dark background looking mysterious."
 
-<p align="center">
-  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_dark_background_base.png" width="256" height="256">
-&nbsp; &nbsp; &nbsp; &nbsp;
-  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_mysterious_dark_background_256.png" width="256" height="256">
-&nbsp; &nbsp; &nbsp; &nbsp;
-  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_dark_background512.png" width="256" height="256">
-</p>
+<div align="center">
 
+| <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_dark_background_base.png" width="256" height="256"> | <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_mysterious_dark_background_256.png" width="256" height="256"> | <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/woman_dark_background512.png" width="256" height="256"> |
+| --- | --- | --- |
+| Baseline Stable Diffusion | Finetuned on 256x256 with a batch size of 4, for 577 epochs  | Finetuned on 512x512, with a batch size of 1, for 72 epochs |
+
+</div>
+
+<br>
 
 4. To test the spectrum of our model's complexity, we also prompted with an untrained text prompt. 
    
    **Prompt:** "A beautiful horse running through a field"
-<p align="center">
-  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/base_dziuk.png" width="256" height="256">
-&nbsp; &nbsp; &nbsp; &nbsp;
-  <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/horse_512.png" width="256" height="256">
-</p>
+
+<div align="center">
+
+| <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/base_dziuk.png" width="256" height="256"> | <img src="https://github.com/martingasparyan/Fine-Tune-Stable-Diffusion/blob/main/horse_512.png" width="256" height="256"> |
+| --- | --- |
+| Baseline Stable Diffusion | Finetuned on a resolution of 512x512 |
+
+</div>
+
 
 
 ### Conclusion
