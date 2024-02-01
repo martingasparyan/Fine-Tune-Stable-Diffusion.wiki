@@ -49,6 +49,7 @@ The images below showcase the outcomes of our fine-tuned Stable Diffusion model,
 * The leftmost images are produced by the base Stable Diffusion model without fine-tuning.
 * The middle images are fine-tuned on a resolution of 256x256 pixels with a batch size of 4, for 577 epochs.
 * The rightmost images are fine-tuned on a resolution of 512x512 pixels, using a batch size of 1, and continuing for 72 epochs. Additionally, mixed precision is enabled, enhancing the precision and efficiency of the training process.
+<br>
 
 1.  **Prompt:** "A young man."
 
