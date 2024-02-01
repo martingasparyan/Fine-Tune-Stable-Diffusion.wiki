@@ -61,8 +61,6 @@ The images below showcase the outcomes of our fine-tuned Stable Diffusion model,
 
 </div>
 
-<br>
-
 2. **Prompt:** "A young woman with blue eyes against a dark background."
 
 
