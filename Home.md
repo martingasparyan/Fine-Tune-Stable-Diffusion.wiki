@@ -114,4 +114,4 @@ The images below showcase the outcomes of our fine-tuned Stable Diffusion model,
 We welcome contributions from the community! If you would like to contribute to the project, please contact us.
 
 ## License
-This project is licensed under the MIT License.
+This project is licensed under creativeml-openrail-m.
